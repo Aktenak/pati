@@ -23,7 +23,7 @@ Think of the old desktop assistants, rebuilt for today: no ads, no tracking, and
 
 Built-in characters: **Tungarix**, a rock wolf in sunglasses, and **Atlas**, a calm holographic assistant.
 
-Optional **fan packs** (extra characters) can be installed in **Settings > Character > Fan packs**. Nothing is fetched until you press "Load list" or accept the one-time offer described here; the packs come from a separate repository ([tungarix/pati-fan-packs](https://github.com/tungarix/pati-fan-packs)), not from this one. They are unofficial fan drawings. Since 0.5.6, on the first launch after an update or a fresh install, Pati asks once in a bubble whether to download the fan packs you do not have yet. Say yes and it downloads them all, checking each file's SHA-256 and type; say no and it never asks again, and the list stays under Settings. Packs you installed from the store are never offered.
+Optional **fan packs** (extra characters) can be installed in **Settings > Character > Fan packs**. Nothing is fetched until you press "Load list" or accept the one-time offer described here; the packs come from a separate repository ([Aktenak/pati-fan-packs](https://github.com/Aktenak/pati-fan-packs)), not from this one. They are unofficial fan drawings. Since 0.5.6, on the first launch after an update or a fresh install, Pati asks once in a bubble whether to download the fan packs you do not have yet. Say yes and it downloads them all, checking each file's SHA-256 and type; say no and it never asks again, and the list stays under Settings. Packs you installed from the store are never offered.
 
 ## Install
 
@@ -60,9 +60,9 @@ It downloads with progress, checks the files, starts the model when Pati starts 
 `%LOCALAPPDATA%\Pati\model`; **Remove** in the same place deletes them.
 
 **Advanced / do it yourself:** download [llama.cpp](https://github.com/ggml-org/llama.cpp/releases) (CUDA build for an
-NVIDIA card, Vulkan for others) and, from the [`pati-4b-v44` release](https://github.com/tungarix/pati/releases/tag/pati-4b-v44),
+NVIDIA card, Vulkan for others) and, from the [`pati-4b-v44` release](https://github.com/Aktenak/pati/releases/tag/pati-4b-v44),
 the two model files `Pati-4B-v44-Q4_K_M-0000{1,2}-of-00002.gguf` plus `mmproj-4B-F16.gguf` (from the
-[`pati-4b-v1` release](https://github.com/tungarix/pati/releases/tag/pati-4b-v1); the vision file did not change) into one
+[`pati-4b-v1` release](https://github.com/Aktenak/pati/releases/tag/pati-4b-v1); the vision file did not change) into one
 folder, then run
 `llama-server -m Pati-4B-v44-Q4_K_M-00001-of-00002.gguf --mmproj mmproj-4B-F16.gguf --jinja -ngl 99 --port 8080`.
 Pati finds it on port 8080 by itself.

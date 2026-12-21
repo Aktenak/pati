@@ -12,7 +12,7 @@ import type { PackInfo } from '../shared/types.ts'
 import { readCharacterPack } from './characters.ts'
 
 /** The one place the packs live: the latest release of this repository. */
-export const PACKS_BASE = 'https://github.com/tungarix/pati-fan-packs/releases/latest/download/'
+export const PACKS_BASE = 'https://github.com/Aktenak/pati-fan-packs/releases/latest/download/'
 
 const ID = /^[a-z0-9-]{1,40}$/
 const ZIP_NAME = /^[A-Za-z0-9._-]{1,100}\.zip$/

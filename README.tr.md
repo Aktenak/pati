@@ -23,7 +23,7 @@ Eski masaüstü asistanlarının bugüne göre yeniden yapılmış hali: reklam 
 
 Yerleşik karakterler: güneş gözlüklü rock kurdu **Tungarix** ve sakin holografik asistan **Atlas**.
 
-İsteğe bağlı **hayran paketleri** (ek karakterler) **Ayarlar > Karakter > Hayran paketleri**nden kurulur. "Listeyi getir"e basmadan ya da bu tek seferlik teklifi kabul etmeden hiçbir şey indirilmez; paketler bu depodan değil, ayrı bir depodan ([tungarix/pati-fan-packs](https://github.com/tungarix/pati-fan-packs)) gelir. Resmî değil, hayran çizimleridir. 0.5.6 ile birlikte, güncellemeden ya da yeni kurulumdan sonraki ilk açılışta Pati balonda bir kez sorar: kurmadığın hayran paketlerini indirsin mi? Evet dersen hepsini indirir (her dosyanın SHA-256 ve dosya türü kontrol edilir); Hayır dersen bir daha sormaz, liste Ayarlar'da hep açık kalır. Store'dan paket kurmuş olanlara hiç sorulmaz.
+İsteğe bağlı **hayran paketleri** (ek karakterler) **Ayarlar > Karakter > Hayran paketleri**nden kurulur. "Listeyi getir"e basmadan ya da bu tek seferlik teklifi kabul etmeden hiçbir şey indirilmez; paketler bu depodan değil, ayrı bir depodan ([Aktenak/pati-fan-packs](https://github.com/Aktenak/pati-fan-packs)) gelir. Resmî değil, hayran çizimleridir. 0.5.6 ile birlikte, güncellemeden ya da yeni kurulumdan sonraki ilk açılışta Pati balonda bir kez sorar: kurmadığın hayran paketlerini indirsin mi? Evet dersen hepsini indirir (her dosyanın SHA-256 ve dosya türü kontrol edilir); Hayır dersen bir daha sormaz, liste Ayarlar'da hep açık kalır. Store'dan paket kurmuş olanlara hiç sorulmaz.
 
 ## Kurulum
 
@@ -59,8 +59,8 @@ de. İlerlemeyi gösterir, dosyaları doğrular, Pati açılınca modeli başlat
 `%LOCALAPPDATA%\Pati\model` klasörüne iner; aynı yerdeki **Kaldır** onları siler.
 
 **Gelişmiş / kendin kur:** [llama.cpp](https://github.com/ggml-org/llama.cpp/releases) indir (NVIDIA kart için CUDA, diğerleri
-için Vulkan sürümü) ve [`pati-4b-v44` sürümünden](https://github.com/tungarix/pati/releases/tag/pati-4b-v44) iki model dosyasını
-(`Pati-4B-v44-Q4_K_M-0000{1,2}-of-00002.gguf`), ayrıca [`pati-4b-v1` sürümünden](https://github.com/tungarix/pati/releases/tag/pati-4b-v1)
+için Vulkan sürümü) ve [`pati-4b-v44` sürümünden](https://github.com/Aktenak/pati/releases/tag/pati-4b-v44) iki model dosyasını
+(`Pati-4B-v44-Q4_K_M-0000{1,2}-of-00002.gguf`), ayrıca [`pati-4b-v1` sürümünden](https://github.com/Aktenak/pati/releases/tag/pati-4b-v1)
 `mmproj-4B-F16.gguf` dosyasını (görme dosyası değişmedi) aynı klasöre al, sonra
 `llama-server -m Pati-4B-v44-Q4_K_M-00001-of-00002.gguf --mmproj mmproj-4B-F16.gguf --jinja -ngl 99 --port 8080`
 çalıştır. Pati modeli 8080 portunda kendisi bulur.

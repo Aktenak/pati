@@ -28,10 +28,10 @@ export interface Manifest {
   legacy?: ModelFile[][]
 }
 
-const RELEASE_V1 = 'https://github.com/tungarix/pati/releases/download/pati-4b-v1/'
-const RELEASE_V3 = 'https://github.com/tungarix/pati/releases/download/pati-4b-v3/'
-const RELEASE_V42 = 'https://github.com/tungarix/pati/releases/download/pati-4b-v42/'
-const RELEASE_V44 = 'https://github.com/tungarix/pati/releases/download/pati-4b-v44/'
+const RELEASE_V1 = 'https://github.com/Aktenak/pati/releases/download/pati-4b-v1/'
+const RELEASE_V3 = 'https://github.com/Aktenak/pati/releases/download/pati-4b-v3/'
+const RELEASE_V42 = 'https://github.com/Aktenak/pati/releases/download/pati-4b-v42/'
+const RELEASE_V44 = 'https://github.com/Aktenak/pati/releases/download/pati-4b-v44/'
 const file = (name: string, size: number, sha256: string, url = RELEASE_V44 + name): ModelFile => ({ name, url, size, sha256 })
 const MMPROJ = file('mmproj-4B-F16.gguf', 672423616, 'cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864', RELEASE_V1 + 'mmproj-4B-F16.gguf')
 

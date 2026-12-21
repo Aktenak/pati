@@ -24,7 +24,7 @@
   "build": {
     "publish": {
       "provider": "github",
-      "owner": "tungarix",
+      "owner": "Aktenak",
       "repo": "pati"
     },
     "appId": "com.arda.pati",

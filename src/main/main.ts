@@ -1381,7 +1381,7 @@ ipcMain.on('hide-pet', () => {
 
 ipcMain.on('model-install', () => void installModel())
 ipcMain.on('model-cancel', () => installing?.abort())
-ipcMain.on('model-doc', () => void shell.openExternal('https://github.com/tungarix/pati/blob/main/docs/PATI-4B.md'))
+ipcMain.on('model-doc', () => void shell.openExternal('https://github.com/Aktenak/pati/blob/main/docs/PATI-4B.md'))
 ipcMain.on('model-remove', async () => {
   if (installing) return
   await localModel.uninstall()
