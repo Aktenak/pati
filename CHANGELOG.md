@@ -2,10 +2,10 @@
 
 All notable changes to Pati. Versions follow [semantic versioning](https://semver.org).
 
-## 0.5.8 (2026-12-22)
+## 0.5.9 (2026-12-22)
 
 ### Changed
-- **New home on GitHub.** Pati moved from `tungarix/pati` to [Aktenak/pati](https://github.com/Aktenak/pati). Updates, the Pati-4B model files and the fan packs are now fetched from the new address. Nothing else changed: settings, memory and installed models stay as they are. Older versions keep finding updates because GitHub redirects the old address.
+- **New home on GitHub.** Pati moved from `tungarix/pati` to [Aktenak/pati](https://github.com/Aktenak/pati). Updates, the Pati-4B model files and the fan packs are now fetched from the new address. Nothing else changed: settings, memory and installed models stay as they are. Older versions keep finding updates because GitHub redirects the old address. (0.5.8 was tagged but never released.)
 
 ## 0.5.7 (2026-11-09)
 

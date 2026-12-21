@@ -9,7 +9,8 @@ import path from 'node:path'
 const OUT = path.join(import.meta.dirname, '..', 'build', 'piper')
 const VOICES = path.join(OUT, 'voices')
 const ZIP = { url: 'https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_windows_amd64.zip', sha256: 'f3c58906402b24f3a96d92145f58acba6d86c9b5db896d207f78dc80811efcea' }
-const VOICE_URL = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/tr/tr_TR/dfki/medium/'
+// pinned revision: main was retrained on 2026-12-11 (same file name, other voice)
+const VOICE_URL = 'https://huggingface.co/rhasspy/piper-voices/resolve/a71e68ee0ba811eb9dccd018bcc7c824aaf3ac3e/tr/tr_TR/dfki/medium/'
 const VOICE_FILES = [
   { name: 'tr_TR-dfki-medium.onnx', sha256: '2844717f524ab965d3fe86e60562cbb601d3e456836efcc2196cc3a14112a8fb' },
   { name: 'tr_TR-dfki-medium.onnx.json', sha256: '13ebd7810f1b61b5027583cf3131a0a233b6ea81c38f2200ebc4ff41c3cca039' },
