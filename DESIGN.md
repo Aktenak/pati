@@ -148,7 +148,7 @@ Bu belge koddaki MEVCUT durumu anlatır (sürüm 0.5.9). Yeni karar içermez. Fr
 
 ## Overview
 
-**Creative North Star: "Masaüstündeki yoldaş"** (öneri, Arda onaylamadı)
+**Creative North Star: "Masaüstündeki yoldaş"**
 
 Üç ayrı görsel yüzey var:
 
